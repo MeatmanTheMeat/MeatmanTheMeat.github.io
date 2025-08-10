@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+body{
+    background-color:black;
+    font-family: "Unbounded";
+    font-weight: 300;
+}
+.brain{
+    background-image: url(images/brainpat.jpg);
+    background-attachment: fixed;
+    background-size: contain;
+    padding:10px;
+    color: black;
+}
+.text{
+    color:white;
+}
+.pucto{
+    display: inline;
+}
+h1{
+    background-color: indianred;
+}
+#desc1{
+    background-color: indianred;
+    padding: 10px;
+}
+h4{
+    background-color: indianred;
+    padding:10px;
+}
+.grd{
+    background-color: white;
+    padding: 30px;
+    border-radius: 55pt;
+}
+.ss{
+    display: inline;
+    background-color:indianred;
+    padding: 7px;
+    border-radius: 55pt;
+}
+article{
+    background-color:black;
+    padding:15px;
+}
+.head{
+    background-color:indianred;
+    padding: 20px;
+}
+.прим{
+    color:gray;
+}
